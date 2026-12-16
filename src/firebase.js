@@ -11,9 +11,9 @@ const config = {
   storageBucket: "ntic-yobe-boys-2k26-foru-8e730.firebasestorage.app",
   messagingSenderId: "264928880892",
   appId: "1:264928880892:web:f7fad36f4710ddd5774f79"
-}
 
-}
+
+
 const configured = Object.values(config).every(Boolean)
 const app = configured ? initializeApp(config) : null
 export const auth = app ? getAuth(app) : null
